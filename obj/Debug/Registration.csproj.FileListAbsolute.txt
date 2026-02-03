@@ -1,0 +1,11 @@
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\bin\Debug\Registration.exe.config
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\bin\Debug\Registration.exe
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\bin\Debug\Registration.pdb
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\obj\Debug\Registration.csproj.AssemblyReference.cache
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\obj\Debug\Registration.csproj.SuggestedBindingRedirects.cache
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\obj\Debug\Registration.Form1.resources
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\obj\Debug\Registration.Properties.Resources.resources
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\obj\Debug\Registration.csproj.GenerateResource.cache
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\obj\Debug\Registration.csproj.CoreCompileInputs.cache
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\obj\Debug\Registration.exe
+C:\Users\hadeel alparq\source\repos\secondlec\Registration\Registration\obj\Debug\Registration.pdb
