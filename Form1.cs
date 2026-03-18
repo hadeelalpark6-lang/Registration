@@ -33,9 +33,12 @@ namespace Registration
             string name = txtName.Text.Trim();
             string email = txtEmail.Text.Trim();
             string password = txtPassword.Text.Trim();
+            string gender = rbMale.Checked ? "Male" : "Female";
+            string birthday = dtBirth.Value.ToShortDateString();
+            string country = cbCountry.Text;
             string emailPattern = @"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$";
 
-
+         
             bool valid = true;
 
             // Name (حروف فقط)
@@ -92,7 +95,11 @@ namespace Registration
                 lblResult.Text =
                     "Name: " + name + "\n" +
                     "Email: " + email + "\n" +
-                    "Password: " + password;
+                    "Password: " + password + "\n" +
+                    "Gender: " + gender + "\n" +
+                    "Birhday: " + birthday + "\n" +
+                    "Country:" + country;
+
             }
         }
 
@@ -105,7 +112,7 @@ namespace Registration
             }
 
             string record =
-                lblResult.Text +
+               lblResult.Text+
                 "\n----------------------------\n\n";
 
             File.AppendAllText("data.txt", record);
@@ -170,6 +177,21 @@ namespace Registration
         {
             btnReset.BackColor = SystemColors.Control;
 
+        }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnColor_Click(object sender, EventArgs e)
+        {
+            ColorDialog cd = new ColorDialog();
+
+            if (cd.ShowDialog() == DialogResult.OK)
+            {
+                this.BackColor = cd.Color;
+            }
         }
     }
 }
